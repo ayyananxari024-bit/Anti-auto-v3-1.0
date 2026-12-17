@@ -1,0 +1,3 @@
+# Minimal dependencies for Lightweight Windows Desktop Agent
+# pynput (~5 MB RAM): Global Esc kill-switch & F9 push-to-talk hotkey listener
+pynput>=1.7.6
